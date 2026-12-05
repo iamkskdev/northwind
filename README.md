@@ -39,10 +39,10 @@ Northwind is not a real company. The business, copy, statistics, and testimonial
 
 - Writing mobile-first CSS and adding desktop styles with `min-width` media queries
 - Building layouts with flexbox and `gap`
-- Using relative units (`rem`, `ch`, `clamp()`) instead of fixed pixel sizes
+- Using relative units (`rem`, `ch`) instead of fixed pixel sizes
 - Semantic, accessible HTML
 - Organizing JavaScript into modules
-- Using Git and deploying with Netlify
+- Using Git and deploying with Github pages
 
 ## Project structure
 
