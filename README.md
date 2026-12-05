@@ -56,3 +56,6 @@ Northwind is not a real company. The business, copy, statistics, and testimonial
     ├── icon/
     └── images/
 ```
+## Credits
+
+- Photo by [Moe Magners](https://www.pexels.com/@moe-magners/) on [Pexels](https://www.pexels.com/photo/7495291/)
