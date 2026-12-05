@@ -15,7 +15,7 @@ Northwind is not a real company. The business, copy, statistics, and testimonial
 - HTML5 (semantic elements)
 - CSS3 (flexbox, `rem` units, `min-width` media queries)
 - JavaScript (ES modules)
-- [Source Sans 3](https://fonts.google.com/specimen/Source+Sans+3) via Google Fonts
+- [Source Sans 3](https://fonts.google.com/specimen/Sora) via Google Fonts
 
 ## What's done
 
