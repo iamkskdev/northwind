@@ -4,7 +4,7 @@ A mobile-first website for **Northwind**, a fictional web design studio. This is
 
 > 🚧 **Work in progress.** The navbar, hero, and about sections are done. The remaining sections are listed in the roadmap below.
 
-**Live preview:** 
+**Live preview:** https://iamkskdev.github.io/northwind/
 
 ## About this project
 
@@ -15,7 +15,7 @@ Northwind is not a real company. The business, copy, statistics, and testimonial
 - HTML5 (semantic elements)
 - CSS3 (flexbox, `rem` units, `min-width` media queries)
 - JavaScript (ES modules)
-- [Source Sans 3](https://fonts.google.com/specimen/Sora) via Google Fonts
+- [Sora](https://fonts.google.com/specimen/Sora) via Google Fonts
 
 ## What's done
 
