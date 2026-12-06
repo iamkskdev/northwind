@@ -40,8 +40,8 @@ section {
     cursor: pointer;
 }
 
-.lift-on-hover:hover {
-    transform: translateY(-2px);
+.lift-on-hover:active {
+    transform: translateY(2px) !important;
 }
 
 .muted-text {
@@ -93,9 +93,10 @@ section {
     align-items: flex-end;
     font-size: 1.25rem;
     width: 100%;
-    gap: 16px;
+    gap: 12px;
     margin: 0;
     list-style-type: none;
+    font-weight: 600;
 }
 
 .nav-links.active {
@@ -162,11 +163,11 @@ section {
     color: #333333;
 }
 
-.btn-primary:hover, .btn-primary:focus {
+.btn-primary:active {
     background-color: #0a4a3f;
 }
 
-.btn-outline:hover, .btn-outline:focus {
+.btn-outline:active {
     background-color: #B1C9C5;
 }
 
@@ -183,7 +184,7 @@ section {
 .stats-list dd {
     font-size: 2rem;
     font-weight: 700;
-    color: #0a4a3f;
+    color: #000000;
 }
 
 .stats-list dd, .stats-list dt {
@@ -261,21 +262,38 @@ section {
 /* ---------- Desktop {min-width: 768px or bigger} ---------- */
 
 @media (min-width: 768px) {
- 
 
-/*Navbar*/
+
+/*Misc*/
 
     section {
         padding: 70px 0;
         min-height: 75vh;
     }
- 
+
     .muted-text {
         font-size: 20px;
     }
+
+    .lift-on-hover:hover {
+        transform: translateY(-2px);
+    }
+
+    .btn-primary:hover {
+        background-color: #0a4a3f;
+    }
+
+    .btn-outline:hover {
+        background-color: #B1C9C5;
+    }
+     
+
+/*Navbar*/
+
  
     .navbar {
         flex-wrap: nowrap;
+        justify-content: space-evenly;
         gap: 20px;
         padding: 1rem 1rem;
     }
@@ -290,14 +308,17 @@ section {
         flex-wrap: nowrap;
         align-items: center;
         width: auto;
+        font-size: 1.2rem;
+        gap: 30px;
     }    
 
 
 /*Hero*/
 
     .hero h1 {
-        max-width: 18ch;
+        max-width: 20ch;
         font-size: 4.6875rem;
+        padding-top: 7.5rem;
     }
 
     .hero .lead {
@@ -310,7 +331,8 @@ section {
 
     .hero-actions {
         width: auto;
-        max-width: 40rem;
+        width: 50rem;
+        justify-content: center;
         padding-bottom: 4.5rem;
         border-bottom: 1px solid rgba(51, 51, 51, 0.18);
         flex-direction: row;
@@ -330,11 +352,12 @@ section {
     .stats-list {
         gap: 30px;
         border: 0;
+        margin: 0;
     }
 
     .stats-list dd {
         font-size: 35px;
-        color: #0f6b5c;
+        color: #0b4e43;
     }   
 
 
