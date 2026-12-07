@@ -1,5 +1,18 @@
 /* ---------- Base / reset ---------- */
 
+:root {
+    --bg: #ffffff;
+    --surface: #ffffff;
+    --primary-text: #333333;
+    --secondary-text: #0f6b5c;
+    --border: rgba(51, 51, 51, 0.18);
+    --brand: #0f6b5c;
+    --brand-hover: #0a4a3f;
+    --brand-hover-secondary: #c2e3db; 
+    --on-brand: #ffffff;
+    --accent:#E07E3F;
+}
+
 * {
     box-sizing: border-box;
 }
@@ -11,7 +24,7 @@ html {
 body {
     font-family: "Source Sans 3", sans-serif;
     margin: 0;
-    color: #333333;
+    color: var(--primary-text);
 }
 
 img {
@@ -26,10 +39,11 @@ a {
 
 button {
     font-family: inherit;
+    color: inherit;
 }
 
 section {
-    padding: 50px 24px;
+    padding: 4.75rem 1.5rem;
 }
 
 
@@ -50,11 +64,11 @@ section {
     font-weight: 500;
 }
 
-:focus-visible {
-    outline: 3px solid #0f6b5c;
-    outline-offset: 3px;
+.eyebrow {
+    color: var(--brand);
+    font-size: 1rem;
+    font-weight: 600;
 }
-
 
 /* ---------- Header (phone) ---------- */
 
@@ -66,15 +80,14 @@ section {
     gap: 1rem;
     width: 100%;
     position: fixed;
-    background-color: #ffffff;
+    background-color: var(--surface);
     padding: 0.625rem 1.25rem;
-    border-bottom: 1px solid rgba(51, 51, 51, 0.18);
+    border-bottom: 1px solid var(--border);
     z-index: 1000;
 }
 
 .brand {
     text-decoration: none;
-    color: #333333;
     font-weight: 700;
     font-size: 1.5rem;
     display: flex;
@@ -106,16 +119,16 @@ section {
 .contact-btn {
     padding: 0.8rem 1.25rem;
     border-radius: 10px;
-    background-color: #06352d;
+    background-color: var(--brand);
     font-weight: 600;
     font-size: 1.25rem;
-    color: white;
+    color: var(--on-brand);
     border: 0;
     cursor: pointer;
 }
 
 .nav-links li:hover {
-    color: #0f6b5c  ;
+    color: var(--brand-hover);
 }
 
 /* ---------- Hero (phone) ---------- */
@@ -126,7 +139,6 @@ section {
     align-items: center;
     text-align: center;
     font-size: 1.25rem;
-    padding: 7rem 1.5rem 0 1.5rem;
     line-height: 1;
 }
 
@@ -151,24 +163,26 @@ section {
 .hero-btn {
     padding: 0.75rem 2rem;
     border-radius: 10px;
-    color: white;
-    background-color: #0f6b5c;
-    border: 2px solid #0f6b5c;
+    background-color: var(--brand);
+    border: 4px solid var(--brand);
     font-size: 1.125rem;
     font-weight: 600;
 }
 
+.btn-primary {
+    color: var(--on-brand);
+}
+
 .btn-outline {
-    background-color: #ffffff;
-    color: #333333;
+    background-color: var(--surface);
 }
 
 .btn-primary:active {
-    background-color: #0a4a3f;
+    background-color: var(--brand-hover);
 }
 
 .btn-outline:active {
-    background-color: #B1C9C5;
+    background-color: var(--brand-hover-secondary);
 }
 
 .stats-list {
@@ -178,13 +192,13 @@ section {
     flex-wrap: wrap;
     gap: 2rem;
     padding: 2.125rem;
-    border-top: 1px solid rgba(51, 51, 51, 0.18);
+    border-top: 1px solid var(--border);
 }
 
 .stats-list dd {
     font-size: 2rem;
     font-weight: 700;
-    color: #000000;
+    color: var(--brand);
 }
 
 .stats-list dd, .stats-list dt {
@@ -200,8 +214,6 @@ section {
     align-items: center;
     justify-content: center;
     gap: 5%;
-    padding: 1.25rem;
-    padding-top: 1.75rem;
 }
 
 .about-img {
@@ -216,10 +228,7 @@ section {
 }
 
 .about-eyebrow {
-    color: #0f6b5c;
     margin: 1.25rem 0 0.25rem 0.2rem;
-    font-size: 1rem;
-    font-weight: 600;
 }
 
 .about-title {
@@ -253,12 +262,63 @@ section {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #E07E3F;
+  background: var(--accent);
 }
 
 
+/* ---------- Services (phone) ---------- */
 
+.services {
+    padding-top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
 
+.services h2 {
+    margin: 0;
+    font-size: 2rem;
+    text-align: center;
+}
+
+.services-lead {
+    text-align: center;
+    margin: 0;
+    padding: 0.5rem 1rem 1.5rem 0;
+}
+
+.services-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+}
+
+.service-card {
+    max-width: 50ch;
+    padding: 2rem;
+    box-shadow: 0 0 0 1px var(--border);
+    border-radius: 1rem; 
+}
+
+.service-card h3 {
+    margin: 0;
+    padding: 0;
+    font-size: 1.25rem;
+}
+
+.service-card-lead{
+    text-align: start;
+    padding: 0.3rem 0;
+    font-size: 1.12 rem;
+    margin: 0;
+}
+
+.service-price {
+    font-size: 1.12rem;
+    font-weight: 600;
+    color: var(--secondary-text);
+} 
 /* ---------- Desktop {min-width: 768px or bigger} ---------- */
 
 @media (min-width: 768px) {
@@ -267,7 +327,6 @@ section {
 /*Misc*/
 
     section {
-        padding: 70px 0;
         min-height: 75vh;
     }
 
@@ -279,12 +338,12 @@ section {
         transform: translateY(-2px);
     }
 
-    .btn-primary:hover {
-        background-color: #0a4a3f;
+    .btn-primary:hover, .contact-btn:hover {
+        background-color: var(--brand-hover);
     }
 
     .btn-outline:hover {
-        background-color: #B1C9C5;
+        background-color: var(--brand-hover-secondary);
     }
      
 
@@ -334,20 +393,13 @@ section {
         width: 50rem;
         justify-content: center;
         padding-bottom: 4.5rem;
-        border-bottom: 1px solid rgba(51, 51, 51, 0.18);
+        border-bottom: 1px solid var(--border);
         flex-direction: row;
     }
 
     .hero-btn {
         padding: 1.125rem 2.5rem;
-        border: 4px solid #0f6b5c;
     }
-
-    .btn-outline {
-        color: inherit;
-        border: 4px solid #0f6b5c;
-    }
-
 
     .stats-list {
         gap: 30px;
@@ -357,7 +409,7 @@ section {
 
     .stats-list dd {
         font-size: 35px;
-        color: #0b4e43;
+        color: var(--brand);
     }   
 
 

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Northwind</title>
+    <title>Northwind | Web Design & Development Studio</title>
     <link rel="icon" href="./assets/icon/n-icon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./Styles/style.css"></head>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -12,17 +12,17 @@
 <body>
     <header>
         <nav class="navbar">
-            <a href="index.html" class="brand">
+            <a href="/" class="brand">
                 <img src="./assets/icon/n-icon.svg" width="32" height="32" alt="N logo" class="brand-logo">
                 <span class="brand-name">Northwind</span>
             </a>
             <button class="nav-toggle">☰</button>
-            <ul class="nav-links muted-text">
-                <li><a href="#about">About</a></li>
-                <li><a href="">Service</a></li>
-                <li><a href="">Projects</a></li>
-                <li><a href="">Testimonials</a></li>
-                <li><a href="">FAQ</a></li>
+            <ul class="nav-links">
+                <li><a href="#about" class=" muted-text">About</a></li>
+                <li><a href="#services" class=" muted-text">Service</a></li>
+                <li><a href="" class=" muted-text">Projects</a></li>
+                <li><a href="" class=" muted-text">Testimonials</a></li>
+                <li><a href="" class=" muted-text">FAQ</a></li>
                 <button class="contact-btn lift-on-hover">Get in touch</button>
             </ul>
         </nav>
@@ -35,17 +35,17 @@
                 <button class="hero-btn btn-primary lift-on-hover">Start a project</button>
                 <button class="hero-btn btn-outline lift-on-hover">See our work</button>
             </div>
-             <dl class="stats-list muted-text">
+             <dl class="stats-list">
                 <div class="stat">
-                    <dt>Websites shipped</dt>
+                    <dt class="muted-text">Websites shipped</dt>
                     <dd>120+</dd>
                 </div>
                 <div class="stat">
-                    <dt>Average launch time</dt>
+                    <dt class="muted-text">Average launch time</dt>
                     <dd>4 weeks</dd>
                 </div>
                 <div class="stat">
-                    <dt>Client satisfaction</dt>
+                    <dt class="muted-text">Client satisfaction</dt>
                     <dd>98%</dd>
                 </div>
             </dl>
@@ -55,7 +55,7 @@
                 <img src="https://images.pexels.com/photos/7495291/pexels-photo-7495291.jpeg?auto=compress&cs=tinysrgb&w=940" alt="Team members discussing a project together in a modern office">
             </div>
             <div class="about-text">
-                <p class="about-eyebrow">ABOUT US</p>
+                <p class="about-eyebrow eyebrow">ABOUT US</p>
                 <h2 class="about-title">Big ideas, handled by a team that listens.</h2>
                 <p>Northwind began with a simple idea: the best websites come from close conversations, not long approval chains. We keep our team small so every client works directly with the designers and developers shaping their project.</p>
                 <p>From first sketch to launch day, we focus on clean design, fast performance, and sites that are easy for you to manage. Whether you run a local shop or a growing startup, you get the same care and attention at every step.</p>
@@ -64,6 +64,31 @@
                     <li><span class="dot" aria-hidden="true"></span>Built for speed, accessibility, and search</li>
                     <li><span class="dot" aria-hidden="true"></span>Simple handover, with support after launch</li>
                 </ul>
+            </div>
+        </section>
+        <section class="services" id="services">
+            <p class="eyebrow">SERVICES</p>
+            <h2>What we can build for you</h2>
+            <p class="muted-text services-lead">Three focused offerings, each with a clear scope and a fixed price.</p>
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="service-icon"><img src="./assets/icon/website-icon.svg" width="32" height="32" alt=""></div>
+                    <h3>Business website</h3>
+                    <p class="muted-text service-card-lead">A clean, fast website that explains what you do and makes it easy for customers to get in touch. Designed to look great on every screen.</p>
+                    <p class="service-price">From $3,000 · 3–4 weeks</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-icon"><img src="./assets/icon/store-icon.svg" width="32" height="32" alt=""></div>
+                    <h3>Online stores</h3>
+                    <p class="muted-text service-card-lead">Everything you need to sell online: product pages, secure checkout, and order management. We also show you how to add and update products yourself.</p>
+                    <p class="service-price">From $5,000 · 4–6 weeks</p>
+                </article>
+                <article class="service-card">
+                    <div class="service-card-icon"><img src="./assets/icon/design-icon.svg" width="32" height="32" alt=""></div>
+                    <h3>Redesigns and UI design</h3>
+                    <p class="muted-text service-lead">Already have a site that feels dated? We refresh the layout, colors, and typography, or design new screens for your product from scratch.</p>
+                    <p class="service-price">From $60/hour · flexible scope</p>
+                </article>  
             </div>
         </section>
     </main>
