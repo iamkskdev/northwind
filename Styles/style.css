@@ -25,6 +25,7 @@ body {
     font-family: "Source Sans 3", sans-serif;
     margin: 0;
     color: var(--primary-text);
+    background-color: var(--bg);
 }
 
 img {
@@ -68,6 +69,7 @@ section {
     color: var(--brand);
     font-size: 1rem;
     font-weight: 600;
+    margin: 0;
 }
 
 /* ---------- Header (phone) ---------- */
@@ -164,7 +166,7 @@ section {
     padding: 0.75rem 2rem;
     border-radius: 10px;
     background-color: var(--brand);
-    border: 4px solid var(--brand);
+    border: 3px solid var(--brand);
     font-size: 1.125rem;
     font-weight: 600;
 }
@@ -295,6 +297,8 @@ section {
 }
 
 .service-card {
+    display: flex;
+    flex-direction: column;
     max-width: 50ch;
     padding: 2rem;
     box-shadow: 0 0 0 1px var(--border);
@@ -308,16 +312,17 @@ section {
 }
 
 .service-card-lead{
-    text-align: start;
     padding: 0.3rem 0;
     font-size: 1.12 rem;
-    margin: 0;
+    margin: 0 0 1rem 0;
+    flex-grow: 1;
 }
 
 .service-price {
     font-size: 1.12rem;
     font-weight: 600;
     color: var(--secondary-text);
+    margin: 0;
 } 
 /* ---------- Desktop {min-width: 768px or bigger} ---------- */
 
